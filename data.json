@@ -1,85 +1,48 @@
 {
-  "update_time": "2026-12-26 06:49",
-  "issue_no": 198,
+  "update_time": "2026-12-27 06:41",
+  "issue_no": 199,
   "hot_search": {
     "weibo": [
       {
-        "title": "22岁乡镇女教师厕所烧炭身亡",
-        "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1",
-        "heat": 236984,
+        "title": "学校通报收750元餐费月底清零",
+        "url": "https://s.weibo.com/weibo?q=%E5%AD%A6%E6%A0%A1%E9%80%9A%E6%8A%A5%E6%94%B6750%E5%85%83%E9%A4%90%E8%B4%B9%E6%9C%88%E5%BA%95%E6%B8%85%E9%9B%B6",
+        "heat": 121962,
         "rank": 1
-      },
-      {
-        "title": "在编教师吃空饷直播卖玉",
-        "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E5%90%83%E7%A9%BA%E9%A5%B7%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89",
-        "heat": 223721,
-        "rank": 2
-      },
-      {
-        "title": "22岁女教师烧炭轻生民警提供遗书",
-        "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6",
-        "heat": 220355,
-        "rank": 3
-      },
-      {
-        "title": "律师回应一在编教师脱岗直播卖玉",
-        "url": "https://s.weibo.com/weibo?q=%E5%BE%8B%E5%B8%88%E5%9B%9E%E5%BA%94%E4%B8%80%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E8%84%B1%E5%B2%97%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89",
-        "heat": 165740,
-        "rank": 4
       }
     ],
-    "baidu": [
-      {
-        "title": "舅舅出4万供上学 外甥毕业拒还钱",
-        "url": "https://www.baidu.com/s?wd=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1&sa=fyb_news&rsv_dl=fyb_news",
-        "heat": 7521086,
-        "rank": 1
-      },
-      {
-        "title": "22岁乡镇女教师厕所烧炭中毒身亡",
-        "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
-        "heat": 6560142,
-        "rank": 2
-      },
-      {
-        "title": "三角洲武器玩具刀“围猎”小学生",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%89%E8%A7%92%E6%B4%B2%E6%AD%A6%E5%99%A8%E7%8E%A9%E5%85%B7%E5%88%80%E2%80%9C%E5%9B%B4%E7%8C%8E%E2%80%9D%E5%B0%8F%E5%AD%A6%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news",
-        "heat": 5043398,
-        "rank": 3
-      },
-      {
-        "title": "汽车来了马车专业咋办？也是学校考题",
-        "url": "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E6%9D%A5%E4%BA%86%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%92%8B%E5%8A%9E%EF%BC%9F%E4%B9%9F%E6%98%AF%E5%AD%A6%E6%A0%A1%E8%80%83%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news",
-        "heat": 4461846,
-        "rank": 4
-      }
-    ],
+    "baidu": [],
     "douyin": [],
     "quark": [
       {
-        "title": "22岁乡镇女教师厕所烧炭中毒身亡",
-        "url": "https://so.m.sm.cn/s?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1",
-        "heat": 2157000,
+        "title": "学生被骗百万后 父母又被勒索3千万",
+        "url": "https://so.m.sm.cn/s?q=%E5%AD%A6%E7%94%9F%E8%A2%AB%E9%AA%97%E7%99%BE%E4%B8%87%E5%90%8E+%E7%88%B6%E6%AF%8D%E5%8F%88%E8%A2%AB%E5%8B%92%E7%B4%A23%E5%8D%83%E4%B8%87",
+        "heat": 2711000,
         "rank": 1
       },
       {
-        "title": "4名大学生救火保住8辆车获1万元奖金",
-        "url": "https://so.m.sm.cn/s?q=4%E5%90%8D%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%91%E7%81%AB%E4%BF%9D%E4%BD%8F8%E8%BE%86%E8%BD%A6%E8%8E%B71%E4%B8%87%E5%85%83%E5%A5%96%E9%87%91",
-        "heat": 2104000,
+        "title": "“新型攀比”在学生间流行",
+        "url": "https://so.m.sm.cn/s?q=%E2%80%9C%E6%96%B0%E5%9E%8B%E6%94%80%E6%AF%94%E2%80%9D%E5%9C%A8%E5%AD%A6%E7%94%9F%E9%97%B4%E6%B5%81%E8%A1%8C",
+        "heat": 2173000,
         "rank": 2
       },
       {
-        "title": "在编教师被举报吃空饷 河南通报",
-        "url": "https://so.m.sm.cn/s?q=%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%90%83%E7%A9%BA%E9%A5%B7+%E6%B2%B3%E5%8D%97%E9%80%9A%E6%8A%A5",
-        "heat": 1820000,
+        "title": "万人没考中排队等中公教育退款",
+        "url": "https://so.m.sm.cn/s?q=%E4%B8%87%E4%BA%BA%E6%B2%A1%E8%80%83%E4%B8%AD%E6%8E%92%E9%98%9F%E7%AD%89%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2%E9%80%80%E6%AC%BE",
+        "heat": 1964000,
         "rank": 3
+      },
+      {
+        "title": "13岁少年遭多人殴打家长起诉派出所",
+        "url": "https://so.m.sm.cn/s?q=13%E5%B2%81%E5%B0%91%E5%B9%B4%E9%81%AD%E5%A4%9A%E4%BA%BA%E6%AE%B4%E6%89%93%E5%AE%B6%E9%95%BF%E8%B5%B7%E8%AF%89%E6%B4%BE%E5%87%BA%E6%89%80",
+        "heat": 1765000,
+        "rank": 4
       }
     ],
     "so360": [
       {
-        "title": "女教师厕所烧炭身亡",
-        "url": "https://www.so.com/s?q=%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1&src=know_side_nlp_sohot&tn=news",
-        "heat": 1078504,
+        "title": "“新型攀比”学生间流行",
+        "url": "https://www.so.com/s?q=%E2%80%9C%E6%96%B0%E5%9E%8B%E6%94%80%E6%AF%94%E2%80%9D%E5%AD%A6%E7%94%9F%E9%97%B4%E6%B5%81%E8%A1%8C&src=know_side_nlp_sohot&tn=news",
+        "heat": 1300800,
         "rank": 1
       }
     ]
@@ -335,110 +298,59 @@
   "top15_today": [
     {
       "rank": 1,
-      "title": "舅舅出4万供上学 外甥毕业拒还钱",
-      "heat": 7521086,
-      "url": "https://www.baidu.com/s?wd=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "学生被骗百万后 父母又被勒索3千万",
+      "heat": 2711000,
+      "url": "https://so.m.sm.cn/s?q=%E5%AD%A6%E7%94%9F%E8%A2%AB%E9%AA%97%E7%99%BE%E4%B8%87%E5%90%8E+%E7%88%B6%E6%AF%8D%E5%8F%88%E8%A2%AB%E5%8B%92%E7%B4%A23%E5%8D%83%E4%B8%87",
       "platforms": [
-        "百度"
+        "夸克"
       ],
       "category": "K12教育"
     },
     {
       "rank": 2,
-      "title": "22岁乡镇女教师厕所烧炭中毒身亡",
-      "heat": 6560142,
-      "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "“新型攀比”在学生间流行",
+      "heat": 2173000,
+      "url": "https://so.m.sm.cn/s?q=%E2%80%9C%E6%96%B0%E5%9E%8B%E6%94%80%E6%AF%94%E2%80%9D%E5%9C%A8%E5%AD%A6%E7%94%9F%E9%97%B4%E6%B5%81%E8%A1%8C",
       "platforms": [
-        "百度",
         "夸克"
       ],
       "category": "K12教育"
     },
     {
       "rank": 3,
-      "title": "三角洲武器玩具刀“围猎”小学生",
-      "heat": 5043398,
-      "url": "https://www.baidu.com/s?wd=%E4%B8%89%E8%A7%92%E6%B4%B2%E6%AD%A6%E5%99%A8%E7%8E%A9%E5%85%B7%E5%88%80%E2%80%9C%E5%9B%B4%E7%8C%8E%E2%80%9D%E5%B0%8F%E5%AD%A6%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "万人没考中排队等中公教育退款",
+      "heat": 1964000,
+      "url": "https://so.m.sm.cn/s?q=%E4%B8%87%E4%BA%BA%E6%B2%A1%E8%80%83%E4%B8%AD%E6%8E%92%E9%98%9F%E7%AD%89%E4%B8%AD%E5%85%AC%E6%95%99%E8%82%B2%E9%80%80%E6%AC%BE",
       "platforms": [
-        "百度"
+        "夸克"
       ],
       "category": "K12教育"
     },
     {
       "rank": 4,
-      "title": "汽车来了马车专业咋办？也是学校考题",
-      "heat": 4461846,
-      "url": "https://www.baidu.com/s?wd=%E6%B1%BD%E8%BD%A6%E6%9D%A5%E4%BA%86%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%92%8B%E5%8A%9E%EF%BC%9F%E4%B9%9F%E6%98%AF%E5%AD%A6%E6%A0%A1%E8%80%83%E9%A2%98&sa=fyb_news&rsv_dl=fyb_news",
+      "title": "13岁少年遭多人殴打家长起诉派出所",
+      "heat": 1765000,
+      "url": "https://so.m.sm.cn/s?q=13%E5%B2%81%E5%B0%91%E5%B9%B4%E9%81%AD%E5%A4%9A%E4%BA%BA%E6%AE%B4%E6%89%93%E5%AE%B6%E9%95%BF%E8%B5%B7%E8%AF%89%E6%B4%BE%E5%87%BA%E6%89%80",
       "platforms": [
-        "百度"
+        "夸克"
       ],
       "category": "K12教育"
     },
     {
       "rank": 5,
-      "title": "4名大学生救火保住8辆车获1万元奖金",
-      "heat": 2104000,
-      "url": "https://so.m.sm.cn/s?q=4%E5%90%8D%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%91%E7%81%AB%E4%BF%9D%E4%BD%8F8%E8%BE%86%E8%BD%A6%E8%8E%B71%E4%B8%87%E5%85%83%E5%A5%96%E9%87%91",
-      "platforms": [
-        "夸克"
-      ],
-      "category": "K12教育"
-    },
-    {
-      "rank": 6,
-      "title": "在编教师被举报吃空饷 河南通报",
-      "heat": 1820000,
-      "url": "https://so.m.sm.cn/s?q=%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E8%A2%AB%E4%B8%BE%E6%8A%A5%E5%90%83%E7%A9%BA%E9%A5%B7+%E6%B2%B3%E5%8D%97%E9%80%9A%E6%8A%A5",
-      "platforms": [
-        "夸克"
-      ],
-      "category": "K12教育"
-    },
-    {
-      "rank": 7,
-      "title": "女教师厕所烧炭身亡",
-      "heat": 1078504,
-      "url": "https://www.so.com/s?q=%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1&src=know_side_nlp_sohot&tn=news",
+      "title": "“新型攀比”学生间流行",
+      "heat": 1300800,
+      "url": "https://www.so.com/s?q=%E2%80%9C%E6%96%B0%E5%9E%8B%E6%94%80%E6%AF%94%E2%80%9D%E5%AD%A6%E7%94%9F%E9%97%B4%E6%B5%81%E8%A1%8C&src=know_side_nlp_sohot&tn=news",
       "platforms": [
         "360"
       ],
       "category": "K12教育"
     },
     {
-      "rank": 8,
-      "title": "22岁乡镇女教师厕所烧炭身亡",
-      "heat": 236984,
-      "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E8%BA%AB%E4%BA%A1",
-      "platforms": [
-        "微博"
-      ],
-      "category": "K12教育"
-    },
-    {
-      "rank": 9,
-      "title": "在编教师吃空饷直播卖玉",
-      "heat": 223721,
-      "url": "https://s.weibo.com/weibo?q=%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E5%90%83%E7%A9%BA%E9%A5%B7%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89",
-      "platforms": [
-        "微博"
-      ],
-      "category": "K12教育"
-    },
-    {
-      "rank": 10,
-      "title": "22岁女教师烧炭轻生民警提供遗书",
-      "heat": 220355,
-      "url": "https://s.weibo.com/weibo?q=22%E5%B2%81%E5%A5%B3%E6%95%99%E5%B8%88%E7%83%A7%E7%82%AD%E8%BD%BB%E7%94%9F%E6%B0%91%E8%AD%A6%E6%8F%90%E4%BE%9B%E9%81%97%E4%B9%A6",
-      "platforms": [
-        "微博"
-      ],
-      "category": "K12教育"
-    },
-    {
-      "rank": 11,
-      "title": "律师回应一在编教师脱岗直播卖玉",
-      "heat": 165740,
-      "url": "https://s.weibo.com/weibo?q=%E5%BE%8B%E5%B8%88%E5%9B%9E%E5%BA%94%E4%B8%80%E5%9C%A8%E7%BC%96%E6%95%99%E5%B8%88%E8%84%B1%E5%B2%97%E7%9B%B4%E6%92%AD%E5%8D%96%E7%8E%89",
+      "rank": 6,
+      "title": "学校通报收750元餐费月底清零",
+      "heat": 121962,
+      "url": "https://s.weibo.com/weibo?q=%E5%AD%A6%E6%A0%A1%E9%80%9A%E6%8A%A5%E6%94%B6750%E5%85%83%E9%A4%90%E8%B4%B9%E6%9C%88%E5%BA%95%E6%B8%85%E9%9B%B6",
       "platforms": [
         "微博"
       ],
@@ -531,489 +443,489 @@
     "k12": [
       {
         "rank": 1,
-        "title": "NBA首次上演詹姆斯父子对决",
-        "heat": "1135万🔥",
-        "heat_raw": 11358714,
+        "title": "TES官宣JackeyLove离队",
+        "heat": "1142万🔥",
+        "heat_raw": 11428663,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/NBA%E9%A6%96%E6%AC%A1%E4%B8%8A%E6%BC%94%E8%A9%B9%E5%A7%86%E6%96%AF%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3"
+        "url": "https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3JackeyLove%E7%A6%BB%E9%98%9F"
       },
       {
         "rank": 2,
-        "title": "Coke杯四强出炉复活投票开启",
-        "heat": "1051万🔥",
-        "heat_raw": 10519156,
+        "title": "交换一个被真心打动的时刻",
+        "heat": "1036万🔥",
+        "heat_raw": 10368661,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/Coke%E6%9D%AF%E5%9B%9B%E5%BC%BA%E5%87%BA%E7%82%89%E5%A4%8D%E6%B4%BB%E6%8A%95%E7%A5%A8%E5%BC%80%E5%90%AF"
+        "url": "https://www.douyin.com/search/%E4%BA%A4%E6%8D%A2%E4%B8%80%E4%B8%AA%E8%A2%AB%E7%9C%9F%E5%BF%83%E6%89%93%E5%8A%A8%E7%9A%84%E6%97%B6%E5%88%BB"
       },
       {
         "rank": 3,
-        "title": "北京地铁22号线通车运营",
-        "heat": "927万🔥",
-        "heat_raw": 9277092,
+        "title": "王楚钦谈奥运前心路历程",
+        "heat": "925万🔥",
+        "heat_raw": 9251496,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%80%9A%E8%BD%A6%E8%BF%90%E8%90%A5"
+        "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%B0%88%E5%A5%A5%E8%BF%90%E5%89%8D%E5%BF%83%E8%B7%AF%E5%8E%86%E7%A8%8B"
       },
       {
         "rank": 4,
-        "title": "年度零食红黑榜测评",
-        "heat": "914万🔥",
-        "heat_raw": 9142310,
+        "title": "“西安城墙没有老砖”不实",
+        "heat": "918万🔥",
+        "heat_raw": 9181089,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%B9%B4%E5%BA%A6%E9%9B%B6%E9%A3%9F%E7%BA%A2%E9%BB%91%E6%A6%9C%E6%B5%8B%E8%AF%84"
+        "url": "https://www.douyin.com/search/%E2%80%9C%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99%E6%B2%A1%E6%9C%89%E8%80%81%E7%A0%96%E2%80%9D%E4%B8%8D%E5%AE%9E"
       },
       {
         "rank": 5,
-        "title": "北京地铁22号线发车",
-        "heat": "880万🔥",
-        "heat_raw": 8802141,
+        "title": "我问风我老没老 它说这样就挺好",
+        "heat": "905万🔥",
+        "heat_raw": 9051031,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E5%8F%91%E8%BD%A6"
+        "url": "https://www.douyin.com/search/%E6%88%91%E9%97%AE%E9%A3%8E%E6%88%91%E8%80%81%E6%B2%A1%E8%80%81%20%E5%AE%83%E8%AF%B4%E8%BF%99%E6%A0%B7%E5%B0%B1%E6%8C%BA%E5%A5%BD"
       },
       {
         "rank": 6,
-        "title": "许飞厉娜没和好",
-        "heat": "833万🔥",
-        "heat_raw": 8333062,
+        "title": "万相之王动画开播",
+        "heat": "876万🔥",
+        "heat_raw": 8761454,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E6%B2%A1%E5%92%8C%E5%A5%BD"
+        "url": "https://www.douyin.com/search/%E4%B8%87%E7%9B%B8%E4%B9%8B%E7%8E%8B%E5%8A%A8%E7%94%BB%E5%BC%80%E6%92%AD"
       },
       {
         "rank": 7,
-        "title": "半夏白杨网友跨时空通信",
-        "heat": "814万🔥",
-        "heat_raw": 8141948,
+        "title": "既是手捧花也是伸缩剑",
+        "heat": "853万🔥",
+        "heat_raw": 8538865,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%8D%8A%E5%A4%8F%E7%99%BD%E6%9D%A8%E7%BD%91%E5%8F%8B%E8%B7%A8%E6%97%B6%E7%A9%BA%E9%80%9A%E4%BF%A1"
+        "url": "https://www.douyin.com/search/%E6%97%A2%E6%98%AF%E6%89%8B%E6%8D%A7%E8%8A%B1%E4%B9%9F%E6%98%AF%E4%BC%B8%E7%BC%A9%E5%89%91"
       },
       {
         "rank": 8,
-        "title": "蛋仔疯象莫比新时装曝光",
-        "heat": "776万🔥",
-        "heat_raw": 7761806,
+        "title": "云南玉溪市峨山发生3.3级地震",
+        "heat": "806万🔥",
+        "heat_raw": 8062715,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E8%9B%8B%E4%BB%94%E7%96%AF%E8%B1%A1%E8%8E%AB%E6%AF%94%E6%96%B0%E6%97%B6%E8%A3%85%E6%9B%9D%E5%85%89"
+        "url": "https://www.douyin.com/search/%E4%BA%91%E5%8D%97%E7%8E%89%E6%BA%AA%E5%B8%82%E5%B3%A8%E5%B1%B1%E5%8F%91%E7%94%9F3.3%E7%BA%A7%E5%9C%B0%E9%9C%87"
       },
       {
         "rank": 9,
-        "title": "2026这些突破振奋人心",
+        "title": "一组数据看2026中国向上的轨迹",
         "heat": "761万🔥",
-        "heat_raw": 7617028,
+        "heat_raw": 7616637,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 10,
-        "title": "总在凌晨2-4点醒可能是身体在求救",
+        "title": "打铁花演出演员全身着火跳入湖中",
         "heat": "723万🔥",
-        "heat_raw": 7238357,
+        "heat_raw": 7234264,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E6%89%93%E9%93%81%E8%8A%B1%E6%BC%94%E5%87%BA%E6%BC%94%E5%91%98%E5%85%A8%E8%BA%AB%E7%9D%80%E7%81%AB%E8%B7%B3%E5%85%A5%E6%B9%96%E4%B8%AD&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 11,
-        "title": "妈妈被孩子当众说丑崩溃流泪",
-        "heat": "704万🔥",
-        "heat_raw": 7043873,
+        "title": "孙怡 吴宜泽",
+        "heat": "675万🔥",
+        "heat_raw": 6759872,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E8%A2%AB%E5%AD%A9%E5%AD%90%E5%BD%93%E4%BC%97%E8%AF%B4%E4%B8%91%E5%B4%A9%E6%BA%83%E6%B5%81%E6%B3%AA&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E5%AD%99%E6%80%A1+%E5%90%B4%E5%AE%9C%E6%B3%BD&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 12,
-        "title": "黄晓明自曝曾因“闹太套”差点轻生",
-        "heat": "646万🔥",
-        "heat_raw": 6466113,
+        "title": "这种菜被称为“天然消炎药”",
+        "heat": "637万🔥",
+        "heat_raw": 6377148,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E9%BB%84%E6%99%93%E6%98%8E%E8%87%AA%E6%9B%9D%E6%9B%BE%E5%9B%A0%E2%80%9C%E9%97%B9%E5%A4%AA%E5%A5%97%E2%80%9D%E5%B7%AE%E7%82%B9%E8%BD%BB%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 13,
-        "title": "乘客凌晨2点起床赶地铁22号线首发",
-        "heat": "598万🔥",
-        "heat_raw": 5985864,
+        "title": "TES宣布JackeyLove离队",
+        "heat": "599万🔥",
+        "heat_raw": 5995407,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E4%B9%98%E5%AE%A2%E5%87%8C%E6%99%A82%E7%82%B9%E8%B5%B7%E5%BA%8A%E8%B5%B6%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%A6%96%E5%8F%91&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 14,
-        "title": "陈龙发文报平安",
-        "heat": "560万🔥",
-        "heat_raw": 5603795,
+        "title": "宝马全球召回约200万辆车",
+        "heat": "561万🔥",
+        "heat_raw": 5613806,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E9%99%88%E9%BE%99%E5%8F%91%E6%96%87%E6%8A%A5%E5%B9%B3%E5%AE%89&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E5%AE%9D%E9%A9%AC%E5%85%A8%E7%90%83%E5%8F%AC%E5%9B%9E%E7%BA%A6200%E4%B8%87%E8%BE%86%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 15,
-        "title": "厨师秀抛刀绝活爆火：走红时彻夜难眠",
-        "heat": "523万🔥",
-        "heat_raw": 5232842,
+        "title": "13岁中国小孩哥夺世界街舞冠军",
+        "heat": "502万🔥",
+        "heat_raw": 5026530,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E5%8E%A8%E5%B8%88%E7%A7%80%E6%8A%9B%E5%88%80%E7%BB%9D%E6%B4%BB%E7%88%86%E7%81%AB%EF%BC%9A%E8%B5%B0%E7%BA%A2%E6%97%B6%E5%BD%BB%E5%A4%9C%E9%9A%BE%E7%9C%A0&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=13%E5%B2%81%E4%B8%AD%E5%9B%BD%E5%B0%8F%E5%AD%A9%E5%93%A5%E5%A4%BA%E4%B8%96%E7%95%8C%E8%A1%97%E8%88%9E%E5%86%A0%E5%86%9B&sa=fyb_news&rsv_dl=fyb_news"
       }
     ],
     "adult_edu": [
       {
         "rank": 1,
-        "title": "TES官宣369离队",
-        "heat": "1114万🔥",
-        "heat_raw": 11140610,
+        "title": "俄乌停火结束恢复互袭",
+        "heat": "1142万🔥",
+        "heat_raw": 11422583,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/TES%E5%AE%98%E5%AE%A3369%E7%A6%BB%E9%98%9F"
+        "url": "https://www.douyin.com/search/%E4%BF%84%E4%B9%8C%E5%81%9C%E7%81%AB%E7%BB%93%E6%9D%9F%E6%81%A2%E5%A4%8D%E4%BA%92%E8%A2%AD"
       },
       {
         "rank": 2,
-        "title": "你失约的威海我替你去了",
-        "heat": "1050万🔥",
-        "heat_raw": 10502696,
+        "title": "王楚钦梁靖崑2:1胜温瑞博向鹏",
+        "heat": "1035万🔥",
+        "heat_raw": 10356211,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E4%BD%A0%E5%A4%B1%E7%BA%A6%E7%9A%84%E5%A8%81%E6%B5%B7%E6%88%91%E6%9B%BF%E4%BD%A0%E5%8E%BB%E4%BA%86"
+        "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A6%E6%A2%81%E9%9D%96%E5%B4%912%3A1%E8%83%9C%E6%B8%A9%E7%91%9E%E5%8D%9A%E5%90%91%E9%B9%8F"
       },
       {
         "rank": 3,
-        "title": "你不必衣锦也可以还乡",
-        "heat": "926万🔥",
-        "heat_raw": 9269284,
+        "title": "北京首钢128:104胜广东东阳光",
+        "heat": "924万🔥",
+        "heat_raw": 9249796,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%8D%E5%BF%85%E8%A1%A3%E9%94%A6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%BF%98%E4%B9%A1"
+        "url": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E9%A6%96%E9%92%A2128%3A104%E8%83%9C%E5%B9%BF%E4%B8%9C%E4%B8%9C%E9%98%B3%E5%85%89"
       },
       {
         "rank": 4,
-        "title": "央行：完善资本市场稳市机制",
-        "heat": "899万🔥",
-        "heat_raw": 8998751,
+        "title": "青稚总决赛首日伤害贡献双第一",
+        "heat": "918万🔥",
+        "heat_raw": 9180932,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%A4%AE%E8%A1%8C%EF%BC%9A%E5%AE%8C%E5%96%84%E8%B5%84%E6%9C%AC%E5%B8%82%E5%9C%BA%E7%A8%B3%E5%B8%82%E6%9C%BA%E5%88%B6"
+        "url": "https://www.douyin.com/search/%E9%9D%92%E7%A8%9A%E6%80%BB%E5%86%B3%E8%B5%9B%E9%A6%96%E6%97%A5%E4%BC%A4%E5%AE%B3%E8%B4%A1%E7%8C%AE%E5%8F%8C%E7%AC%AC%E4%B8%80"
       },
       {
         "rank": 5,
-        "title": "这日子没法过了",
-        "heat": "869万🔥",
-        "heat_raw": 8695986,
+        "title": "乌称基辅遭袭全市紧急停电",
+        "heat": "901万🔥",
+        "heat_raw": 9013643,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E8%BF%99%E6%97%A5%E5%AD%90%E6%B2%A1%E6%B3%95%E8%BF%87%E4%BA%86"
+        "url": "https://www.douyin.com/search/%E4%B9%8C%E7%A7%B0%E5%9F%BA%E8%BE%85%E9%81%AD%E8%A2%AD%E5%85%A8%E5%B8%82%E7%B4%A7%E6%80%A5%E5%81%9C%E7%94%B5"
       },
       {
         "rank": 6,
-        "title": "娄艺潇古早感妆造梦回胡一菲",
-        "heat": "830万🔥",
-        "heat_raw": 8309241,
+        "title": "白小纯时光陀螺转出梦的开端",
+        "heat": "869万🔥",
+        "heat_raw": 8691068,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%A8%84%E8%89%BA%E6%BD%87%E5%8F%A4%E6%97%A9%E6%84%9F%E5%A6%86%E9%80%A0%E6%A2%A6%E5%9B%9E%E8%83%A1%E4%B8%80%E8%8F%B2"
+        "url": "https://www.douyin.com/search/%E7%99%BD%E5%B0%8F%E7%BA%AF%E6%97%B6%E5%85%89%E9%99%80%E8%9E%BA%E8%BD%AC%E5%87%BA%E6%A2%A6%E7%9A%84%E5%BC%80%E7%AB%AF"
       },
       {
         "rank": 7,
-        "title": "一诺戈雅FMVP皮肤即将上线",
-        "heat": "813万🔥",
-        "heat_raw": 8133240,
+        "title": "九键盲打挑战",
+        "heat": "832万🔥",
+        "heat_raw": 8320800,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E4%B8%80%E8%AF%BA%E6%88%88%E9%9B%85FMVP%E7%9A%AE%E8%82%A4%E5%8D%B3%E5%B0%86%E4%B8%8A%E7%BA%BF"
+        "url": "https://www.douyin.com/search/%E4%B9%9D%E9%94%AE%E7%9B%B2%E6%89%93%E6%8C%91%E6%88%98"
       },
       {
         "rank": 8,
-        "title": "黄景瑜古早味自拍把我迷倒了",
-        "heat": "775万🔥",
-        "heat_raw": 7758304,
+        "title": "向野三火轮番破冰李宇春",
+        "heat": "802万🔥",
+        "heat_raw": 8023427,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E9%BB%84%E6%99%AF%E7%91%9C%E5%8F%A4%E6%97%A9%E5%91%B3%E8%87%AA%E6%8B%8D%E6%8A%8A%E6%88%91%E8%BF%B7%E5%80%92%E4%BA%86"
+        "url": "https://www.douyin.com/search/%E5%90%91%E9%87%8E%E4%B8%89%E7%81%AB%E8%BD%AE%E7%95%AA%E7%A0%B4%E5%86%B0%E6%9D%8E%E5%AE%87%E6%98%A5"
       },
       {
         "rank": 9,
-        "title": "舅舅出4万供上学 外甥毕业拒还钱",
+        "title": "乌军有新兵白发白胡须 穿拖鞋列队",
         "heat": "752万🔥",
-        "heat_raw": 7521086,
+        "heat_raw": 7520833,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E6%9C%89%E6%96%B0%E5%85%B5%E7%99%BD%E5%8F%91%E7%99%BD%E8%83%A1%E9%A1%BB+%E7%A9%BF%E6%8B%96%E9%9E%8B%E5%88%97%E9%98%9F&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 10,
-        "title": "花3万多相亲被介绍负债4千万男子",
-        "heat": "714万🔥",
-        "heat_raw": 7143426,
+        "title": "林俊杰踩空险摔倒 刘德华一把拽住",
+        "heat": "713万🔥",
+        "heat_raw": 7138191,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E8%8A%B13%E4%B8%87%E5%A4%9A%E7%9B%B8%E4%BA%B2%E8%A2%AB%E4%BB%8B%E7%BB%8D%E8%B4%9F%E5%80%BA4%E5%8D%83%E4%B8%87%E7%94%B7%E5%AD%90&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E6%9E%97%E4%BF%8A%E6%9D%B0%E8%B8%A9%E7%A9%BA%E9%99%A9%E6%91%94%E5%80%92+%E5%88%98%E5%BE%B7%E5%8D%8E%E4%B8%80%E6%8A%8A%E6%8B%BD%E4%BD%8F&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 11,
-        "title": "演员周连生去世",
-        "heat": "675万🔥",
-        "heat_raw": 6759847,
+        "title": "“血观音”的香火为何越烧越旺",
+        "heat": "665万🔥",
+        "heat_raw": 6656950,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%A1%80%E8%A7%82%E9%9F%B3%E2%80%9D%E7%9A%84%E9%A6%99%E7%81%AB%E4%B8%BA%E4%BD%95%E8%B6%8A%E7%83%A7%E8%B6%8A%E6%97%BA&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 12,
-        "title": "女生担心被哥嫂吃绝户提前立遗嘱",
-        "heat": "637万🔥",
-        "heat_raw": 6372513,
+        "title": "百万粉丝主播被家暴第二天照样开播",
+        "heat": "627万🔥",
+        "heat_raw": 6270636,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%99%BE%E4%B8%87%E7%B2%89%E4%B8%9D%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%AE%B6%E6%9A%B4%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%85%A7%E6%A0%B7%E5%BC%80%E6%92%AD&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 13,
-        "title": "乒超空座率近九成",
-        "heat": "590万🔥",
-        "heat_raw": 5907396,
+        "title": "西湖结冰了",
+        "heat": "589万🔥",
+        "heat_raw": 5899752,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E4%B9%92%E8%B6%85%E7%A9%BA%E5%BA%A7%E7%8E%87%E8%BF%91%E4%B9%9D%E6%88%90&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E6%B9%96%E7%BB%93%E5%86%B0%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 14,
-        "title": "哪张脸代表东方美",
-        "heat": "550万🔥",
-        "heat_raw": 5504822,
+        "title": "试管婴儿身份需要婚前告知吗",
+        "heat": "551万🔥",
+        "heat_raw": 5514502,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E5%93%AA%E5%BC%A0%E8%84%B8%E4%BB%A3%E8%A1%A8%E4%B8%9C%E6%96%B9%E7%BE%8E&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E8%BA%AB%E4%BB%BD%E9%9C%80%E8%A6%81%E5%A9%9A%E5%89%8D%E5%91%8A%E7%9F%A5%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 15,
-        "title": "两名财经大V被查",
-        "heat": "511万🔥",
-        "heat_raw": 5119970,
-        "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%90%8D%E8%B4%A2%E7%BB%8F%E5%A4%A7V%E8%A2%AB%E6%9F%A5&sa=fyb_news&rsv_dl=fyb_news"
+        "title": "一个波及全国18省份的跨区域大案",
+        "heat": "326万🔥",
+        "heat_raw": 3265000,
+        "platform": "夸克",
+        "url": "https://so.m.sm.cn/s?q=%E4%B8%80%E4%B8%AA%E6%B3%A2%E5%8F%8A%E5%85%A8%E5%9B%BD18%E7%9C%81%E4%BB%BD%E7%9A%84%E8%B7%A8%E5%8C%BA%E5%9F%9F%E5%A4%A7%E6%A1%88"
       }
     ],
     "e_edu": [
       {
         "rank": 1,
-        "title": "推动消费扩容提质",
+        "title": "2026年世界记住哪些中国词",
         "heat": "1110万🔥",
-        "heat_raw": 11107067,
+        "heat_raw": 11100709,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E6%8E%A8%E5%8A%A8%E6%B6%88%E8%B4%B9%E6%89%A9%E5%AE%B9%E6%8F%90%E8%B4%A8"
+        "url": "https://www.douyin.com/search/2026%E5%B9%B4%E4%B8%96%E7%95%8C%E8%AE%B0%E4%BD%8F%E5%93%AA%E4%BA%9B%E4%B8%AD%E5%9B%BD%E8%AF%8D"
       },
       {
         "rank": 2,
-        "title": "王者荣耀S46新赛季优化汇总",
-        "heat": "937万🔥",
-        "heat_raw": 9374658,
+        "title": "开拓者队记质疑杨瀚森出场安排",
+        "heat": "926万🔥",
+        "heat_raw": 9264926,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80S46%E6%96%B0%E8%B5%9B%E5%AD%A3%E4%BC%98%E5%8C%96%E6%B1%87%E6%80%BB"
+        "url": "https://www.douyin.com/search/%E5%BC%80%E6%8B%93%E8%80%85%E9%98%9F%E8%AE%B0%E8%B4%A8%E7%96%91%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%87%BA%E5%9C%BA%E5%AE%89%E6%8E%92"
       },
       {
         "rank": 3,
-        "title": "2027年公历与2021年完全重合",
-        "heat": "922万🔥",
-        "heat_raw": 9224362,
+        "title": "王者荣耀瑶霜冬藏皮肤设计解析",
+        "heat": "920万🔥",
+        "heat_raw": 9207377,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/2027%E5%B9%B4%E5%85%AC%E5%8E%86%E4%B8%8E2021%E5%B9%B4%E5%AE%8C%E5%85%A8%E9%87%8D%E5%90%88"
+        "url": "https://www.douyin.com/search/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80%E7%91%B6%E9%9C%9C%E5%86%AC%E8%97%8F%E7%9A%AE%E8%82%A4%E8%AE%BE%E8%AE%A1%E8%A7%A3%E6%9E%90"
       },
       {
         "rank": 4,
-        "title": "你的跨年NPC人脉来了",
-        "heat": "891万🔥",
-        "heat_raw": 8918934,
+        "title": "2026惠州马拉松正式开跑",
+        "heat": "911万🔥",
+        "heat_raw": 9114937,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E4%BD%A0%E7%9A%84%E8%B7%A8%E5%B9%B4NPC%E4%BA%BA%E8%84%89%E6%9D%A5%E4%BA%86"
+        "url": "https://www.douyin.com/search/2026%E6%83%A0%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE%E6%AD%A3%E5%BC%8F%E5%BC%80%E8%B7%91"
       },
       {
         "rank": 5,
-        "title": "冬天咕嘟一口热乎的",
-        "heat": "856万🔥",
-        "heat_raw": 8567675,
+        "title": "鲁西南谢厨礼有多讲究",
+        "heat": "898万🔥",
+        "heat_raw": 8981711,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E5%92%95%E5%98%9F%E4%B8%80%E5%8F%A3%E7%83%AD%E4%B9%8E%E7%9A%84"
+        "url": "https://www.douyin.com/search/%E9%B2%81%E8%A5%BF%E5%8D%97%E8%B0%A2%E5%8E%A8%E7%A4%BC%E6%9C%89%E5%A4%9A%E8%AE%B2%E7%A9%B6"
       },
       {
         "rank": 6,
-        "title": "大主宰年番3开播",
-        "heat": "830万🔥",
-        "heat_raw": 8305452,
+        "title": "上学丑关我放学什么事",
+        "heat": "865万🔥",
+        "heat_raw": 8658304,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%A4%A7%E4%B8%BB%E5%AE%B0%E5%B9%B4%E7%95%AA3%E5%BC%80%E6%92%AD"
+        "url": "https://www.douyin.com/search/%E4%B8%8A%E5%AD%A6%E4%B8%91%E5%85%B3%E6%88%91%E6%94%BE%E5%AD%A6%E4%BB%80%E4%B9%88%E4%BA%8B"
       },
       {
         "rank": 7,
-        "title": "薛之谦周深台上互抢麦克风",
-        "heat": "801万🔥",
-        "heat_raw": 8010190,
+        "title": "小个子韩系跨年穿搭预备备",
+        "heat": "816万🔥",
+        "heat_raw": 8167898,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E8%96%9B%E4%B9%8B%E8%B0%A6%E5%91%A8%E6%B7%B1%E5%8F%B0%E4%B8%8A%E4%BA%92%E6%8A%A2%E9%BA%A6%E5%85%8B%E9%A3%8E"
+        "url": "https://www.douyin.com/search/%E5%B0%8F%E4%B8%AA%E5%AD%90%E9%9F%A9%E7%B3%BB%E8%B7%A8%E5%B9%B4%E7%A9%BF%E6%90%AD%E9%A2%84%E5%A4%87%E5%A4%87"
       },
       {
         "rank": 8,
-        "title": "在抖音玩上脆皮捏捏了",
-        "heat": "775万🔥",
-        "heat_raw": 7752023,
-        "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E5%9C%A8%E6%8A%96%E9%9F%B3%E7%8E%A9%E4%B8%8A%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E4%BA%86"
+        "title": "古巴已进入备战状态",
+        "heat": "780万🔥",
+        "heat_raw": 7808769,
+        "platform": "百度",
+        "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 9,
-        "title": "章子怡芭莎封面被吐槽像网红",
+        "title": "进价381元的羽绒服胖东来仅售399元",
         "heat": "742万🔥",
-        "heat_raw": 7425053,
+        "heat_raw": 7425180,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E8%BF%9B%E4%BB%B7381%E5%85%83%E7%9A%84%E7%BE%BD%E7%BB%92%E6%9C%8D%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BB%85%E5%94%AE399%E5%85%83&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 10,
-        "title": "NBA首次父子对决",
-        "heat": "695万🔥",
-        "heat_raw": 6950107,
+        "title": "国家卫健委主任：没想到这句话这么火",
+        "heat": "704万🔥",
+        "heat_raw": 7040340,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=NBA%E9%A6%96%E6%AC%A1%E7%88%B6%E5%AD%90%E5%AF%B9%E5%86%B3&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%8D%AB%E5%81%A5%E5%A7%94%E4%B8%BB%E4%BB%BB%EF%BC%9A%E6%B2%A1%E6%83%B3%E5%88%B0%E8%BF%99%E5%8F%A5%E8%AF%9D%E8%BF%99%E4%B9%88%E7%81%AB&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 11,
-        "title": "黄多多在妈妈的镜头下更漂亮了",
-        "heat": "665万🔥",
-        "heat_raw": 6657636,
+        "title": "幽门螺杆菌致癌量排第一",
+        "heat": "656万🔥",
+        "heat_raw": 6564026,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%9C%A8%E5%A6%88%E5%A6%88%E7%9A%84%E9%95%9C%E5%A4%B4%E4%B8%8B%E6%9B%B4%E6%BC%82%E4%BA%AE%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E5%B9%BD%E9%97%A8%E8%9E%BA%E6%9D%86%E8%8F%8C%E8%87%B4%E7%99%8C%E9%87%8F%E6%8E%92%E7%AC%AC%E4%B8%80&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 12,
-        "title": "车船税即将调整 你家车受影响吗",
-        "heat": "627万🔥",
-        "heat_raw": 6271195,
+        "title": "一辆新能源汽车到底可以被“卖”几次",
+        "heat": "619万🔥",
+        "heat_raw": 6193049,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E4%B8%80%E8%BE%86%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%88%B0%E5%BA%95%E5%8F%AF%E4%BB%A5%E8%A2%AB%E2%80%9C%E5%8D%96%E2%80%9D%E5%87%A0%E6%AC%A1&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 13,
-        "title": "被仅退款商家：平台问题最大",
-        "heat": "580万🔥",
-        "heat_raw": 5808944,
+        "title": "特朗普放话下一个古巴 普京智囊反击",
+        "heat": "581万🔥",
+        "heat_raw": 5810890,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BE%E8%AF%9D%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%8F%A4%E5%B7%B4+%E6%99%AE%E4%BA%AC%E6%99%BA%E5%9B%8A%E5%8F%8D%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 14,
-        "title": "中国AI公司拒绝向Anthropic授权",
+        "title": "Deepseek Harness",
         "heat": "542万🔥",
-        "heat_raw": 5425988,
+        "heat_raw": 5427065,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=Deepseek+Harness&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 15,
-        "title": "上海“大牌车”退场一周",
-        "heat": "256万🔥",
-        "heat_raw": 2569000,
-        "platform": "夸克",
-        "url": "https://so.m.sm.cn/s?q=%E4%B8%8A%E6%B5%B7%E2%80%9C%E5%A4%A7%E7%89%8C%E8%BD%A6%E2%80%9D%E9%80%80%E5%9C%BA%E4%B8%80%E5%91%A8"
+        "title": "“李乃文太委婉 有演员还不如AI”",
+        "heat": "531万🔥",
+        "heat_raw": 5310976,
+        "platform": "百度",
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%9D%8E%E4%B9%83%E6%96%87%E5%A4%AA%E5%A7%94%E5%A9%89+%E6%9C%89%E6%BC%94%E5%91%98%E8%BF%98%E4%B8%8D%E5%A6%82AI%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
       }
     ],
     "books": [
       {
         "rank": 1,
-        "title": "76人大胜湖人",
-        "heat": "1110万🔥",
-        "heat_raw": 11100333,
+        "title": "弗拉格41分率独行侠逆转太阳",
+        "heat": "1104万🔥",
+        "heat_raw": 11044770,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/76%E4%BA%BA%E5%A4%A7%E8%83%9C%E6%B9%96%E4%BA%BA"
+        "url": "https://www.douyin.com/search/%E5%BC%97%E6%8B%89%E6%A0%BC41%E5%88%86%E7%8E%87%E7%8B%AC%E8%A1%8C%E4%BE%A0%E9%80%86%E8%BD%AC%E5%A4%AA%E9%98%B3"
       },
       {
         "rank": 2,
-        "title": "普京签署总统令征兵28.6万人",
-        "heat": "929万🔥",
-        "heat_raw": 9290538,
+        "title": "捷龙三号海上发射任务圆满成功",
+        "heat": "926万🔥",
+        "heat_raw": 9261738,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E6%99%AE%E4%BA%AC%E7%AD%BE%E7%BD%B2%E6%80%BB%E7%BB%9F%E4%BB%A4%E5%BE%81%E5%85%B528.6%E4%B8%87%E4%BA%BA"
+        "url": "https://www.douyin.com/search/%E6%8D%B7%E9%BE%99%E4%B8%89%E5%8F%B7%E6%B5%B7%E4%B8%8A%E5%8F%91%E5%B0%84%E4%BB%BB%E5%8A%A1%E5%9C%86%E6%BB%A1%E6%88%90%E5%8A%9F"
       },
       {
         "rank": 3,
-        "title": "查看你的抖音2026年度回忆",
-        "heat": "915万🔥",
-        "heat_raw": 9157283,
+        "title": "陈伯王者全民狙击赛",
+        "heat": "919万🔥",
+        "heat_raw": 9196376,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E6%9F%A5%E7%9C%8B%E4%BD%A0%E7%9A%84%E6%8A%96%E9%9F%B32026%E5%B9%B4%E5%BA%A6%E5%9B%9E%E5%BF%86"
+        "url": "https://www.douyin.com/search/%E9%99%88%E4%BC%AF%E7%8E%8B%E8%80%85%E5%85%A8%E6%B0%91%E7%8B%99%E5%87%BB%E8%B5%9B"
       },
       {
         "rank": 4,
-        "title": "秋冬女生的年度风格穿搭",
-        "heat": "889万🔥",
-        "heat_raw": 8896088,
+        "title": "那英与海来阿木合唱只要有你",
+        "heat": "910万🔥",
+        "heat_raw": 9108197,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E5%A5%B3%E7%94%9F%E7%9A%84%E5%B9%B4%E5%BA%A6%E9%A3%8E%E6%A0%BC%E7%A9%BF%E6%90%AD"
+        "url": "https://www.douyin.com/search/%E9%82%A3%E8%8B%B1%E4%B8%8E%E6%B5%B7%E6%9D%A5%E9%98%BF%E6%9C%A8%E5%90%88%E5%94%B1%E5%8F%AA%E8%A6%81%E6%9C%89%E4%BD%A0"
       },
       {
         "rank": 5,
-        "title": "保洁大叔上海街头拍硬帅大片",
-        "heat": "845万🔥",
-        "heat_raw": 8457252,
+        "title": "蚊子单杀显卡是什么梗",
+        "heat": "890万🔥",
+        "heat_raw": 8904753,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E4%B8%8A%E6%B5%B7%E8%A1%97%E5%A4%B4%E6%8B%8D%E7%A1%AC%E5%B8%85%E5%A4%A7%E7%89%87"
+        "url": "https://www.douyin.com/search/%E8%9A%8A%E5%AD%90%E5%8D%95%E6%9D%80%E6%98%BE%E5%8D%A1%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
       },
       {
         "rank": 6,
-        "title": "短剧界迎来最权威的年终总结",
-        "heat": "818万🔥",
-        "heat_raw": 8188604,
+        "title": "曼城2:1纽卡斯尔联",
+        "heat": "855万🔥",
+        "heat_raw": 8554495,
         "platform": "抖音",
-        "url": "https://www.douyin.com/search/%E7%9F%AD%E5%89%A7%E7%95%8C%E8%BF%8E%E6%9D%A5%E6%9C%80%E6%9D%83%E5%A8%81%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93"
+        "url": "https://www.douyin.com/search/%E6%9B%BC%E5%9F%8E2%3A1%E7%BA%BD%E5%8D%A1%E6%96%AF%E5%B0%94%E8%81%94"
       },
       {
         "rank": 7,
-        "title": "中纪委直接指导县级打掉一批小官大贪",
-        "heat": "780万🔥",
-        "heat_raw": 7809044,
-        "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E7%BA%AA%E5%A7%94%E7%9B%B4%E6%8E%A5%E6%8C%87%E5%AF%BC%E5%8E%BF%E7%BA%A7%E6%89%93%E6%8E%89%E4%B8%80%E6%89%B9%E5%B0%8F%E5%AE%98%E5%A4%A7%E8%B4%AA&sa=fyb_news&rsv_dl=fyb_news"
+        "title": "袁一琦重庆演唱会",
+        "heat": "811万🔥",
+        "heat_raw": 8117813,
+        "platform": "抖音",
+        "url": "https://www.douyin.com/search/%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A"
       },
       {
         "rank": 8,
-        "title": "金主爱从雪坡滑下 金正恩笑容灿烂",
+        "title": "“我不敢花1000却敢花100个9块9”",
         "heat": "771万🔥",
-        "heat_raw": 7713220,
+        "heat_raw": 7714355,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E9%87%91%E4%B8%BB%E7%88%B1%E4%BB%8E%E9%9B%AA%E5%9D%A1%E6%BB%91%E4%B8%8B+%E9%87%91%E6%AD%A3%E6%81%A9%E7%AC%91%E5%AE%B9%E7%81%BF%E7%83%82&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 9,
-        "title": "李乃文事件要名单还是要反思",
-        "heat": "733万🔥",
-        "heat_raw": 7331198,
+        "title": "男子被十几年好友骗到缅甸被困79天",
+        "heat": "732万🔥",
+        "heat_raw": 7329029,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E6%9D%8E%E4%B9%83%E6%96%87%E4%BA%8B%E4%BB%B6%E8%A6%81%E5%90%8D%E5%8D%95%E8%BF%98%E6%98%AF%E8%A6%81%E5%8F%8D%E6%80%9D&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%A2%AB%E5%8D%81%E5%87%A0%E5%B9%B4%E5%A5%BD%E5%8F%8B%E9%AA%97%E5%88%B0%E7%BC%85%E7%94%B8%E8%A2%AB%E5%9B%B079%E5%A4%A9&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 10,
-        "title": "2027是无春年不宜婚嫁？专家辟谣",
-        "heat": "685万🔥",
-        "heat_raw": 6853762,
+        "title": "王楚钦走到对面接球",
+        "heat": "694万🔥",
+        "heat_raw": 6947909,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%B5%B0%E5%88%B0%E5%AF%B9%E9%9D%A2%E6%8E%A5%E7%90%83&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 11,
-        "title": "22岁乡镇女教师厕所烧炭中毒身亡",
-        "heat": "656万🔥",
-        "heat_raw": 6560142,
+        "title": "瑞幸香港门店设计被嘲不懂本地文化",
+        "heat": "647万🔥",
+        "heat_raw": 6475316,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%91%9E%E5%B9%B8%E9%A6%99%E6%B8%AF%E9%97%A8%E5%BA%97%E8%AE%BE%E8%AE%A1%E8%A2%AB%E5%98%B2%E4%B8%8D%E6%87%82%E6%9C%AC%E5%9C%B0%E6%96%87%E5%8C%96&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 12,
-        "title": "西安白鹿原网红孤独树被连根拔走",
-        "heat": "618万🔥",
-        "heat_raw": 6185291,
+        "title": "缠斗近200年 美国为何死咬古巴不放",
+        "heat": "608万🔥",
+        "heat_raw": 6084325,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E8%A5%BF%E5%AE%89%E7%99%BD%E9%B9%BF%E5%8E%9F%E7%BD%91%E7%BA%A2%E5%AD%A4%E7%8B%AC%E6%A0%91%E8%A2%AB%E8%BF%9E%E6%A0%B9%E6%8B%94%E8%B5%B0&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%BC%A0%E6%96%97%E8%BF%91200%E5%B9%B4+%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%BB%E5%92%AC%E5%8F%A4%E5%B7%B4%E4%B8%8D%E6%94%BE&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 13,
-        "title": "安徽铜陵一企业发生火灾致4死",
-        "heat": "570万🔥",
-        "heat_raw": 5707195,
+        "title": "玉溪地震",
+        "heat": "569万🔥",
+        "heat_raw": 5695549,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E5%AE%89%E5%BE%BD%E9%93%9C%E9%99%B5%E4%B8%80%E4%BC%81%E4%B8%9A%E5%8F%91%E7%94%9F%E7%81%AB%E7%81%BE%E8%87%B44%E6%AD%BB&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E7%8E%89%E6%BA%AA%E5%9C%B0%E9%9C%87&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 14,
-        "title": "四川博主在哈尔滨玩一趟后买房定居",
-        "heat": "533万🔥",
-        "heat_raw": 5336875,
+        "title": "女子带狗喝水直接舔直饮水水龙头",
+        "heat": "513万🔥",
+        "heat_raw": 5139029,
         "platform": "百度",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E5%8D%9A%E4%B8%BB%E5%9C%A8%E5%93%88%E5%B0%94%E6%BB%A8%E7%8E%A9%E4%B8%80%E8%B6%9F%E5%90%8E%E4%B9%B0%E6%88%BF%E5%AE%9A%E5%B1%85&sa=fyb_news&rsv_dl=fyb_news"
+        "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%96%9D%E6%B0%B4%E7%9B%B4%E6%8E%A5%E8%88%94%E7%9B%B4%E9%A5%AE%E6%B0%B4%E6%B0%B4%E9%BE%99%E5%A4%B4&sa=fyb_news&rsv_dl=fyb_news"
       },
       {
         "rank": 15,
         "title": "",
-        "heat": "256万🔥",
-        "heat_raw": 2569000,
+        "heat": "326万🔥",
+        "heat_raw": 3265000,
         "platform": "夸克",
-        "url": "https://so.m.sm.cn/s?q=%E4%B8%8A%E6%B5%B7%E2%80%9C%E5%A4%A7%E7%89%8C%E8%BD%A6%E2%80%9D%E9%80%80%E5%9C%BA%E4%B8%80%E5%91%A8"
+        "url": "https://so.m.sm.cn/s?q=%E4%B8%80%E4%B8%AA%E6%B3%A2%E5%8F%8A%E5%85%A8%E5%9B%BD18%E7%9C%81%E4%BB%BD%E7%9A%84%E8%B7%A8%E5%8C%BA%E5%9F%9F%E5%A4%A7%E6%A1%88"
       }
     ]
   },
